@@ -1,0 +1,8 @@
+[
+ {"id":"E1","subject":"Tiểu đường type 2","relation":"HAS_RISK_FACTOR","object":"Tiền sử gia đình","text":"Tiền sử gia đình mắc tiểu đường là một yếu tố nguy cơ của tiểu đường type 2.","source":"https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/diabetes/game-plan-preventing-type-2-diabetes/prediabetes-screening-how-why/risk-factors-diabetes"},
+ {"id":"E2","subject":"Tiểu đường type 2","relation":"HAS_RISK_FACTOR","object":"Tiền tiểu đường","text":"Tiền tiểu đường làm tăng nguy cơ phát triển tiểu đường type 2.","source":"https://www.cdc.gov/diabetes/risk-factors/"},
+ {"id":"E3","subject":"Tiểu đường type 2","relation":"HAS_SYMPTOM_PATTERN","object":"Có thể không nhận thấy triệu chứng","text":"Triệu chứng tiểu đường type 2 có thể tiến triển trong nhiều năm mà người bệnh không nhận thấy.","source":"https://www.cdc.gov/diabetes/about/about-type-2-diabetes.html"},
+ {"id":"E4","subject":"Tiểu đường","relation":"ASSESSED_BY","object":"Xét nghiệm máu","text":"Nhân viên y tế sử dụng xét nghiệm máu để đánh giá và chẩn đoán tiểu đường; kết quả mô hình học máy không thay thế xét nghiệm.","source":"https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"},
+ {"id":"E5","subject":"Tiểu đường type 2","relation":"MAY_LEAD_TO","object":"Bệnh thận","text":"Tiểu đường type 2 có thể dẫn đến các vấn đề sức khỏe nghiêm trọng, bao gồm bệnh thận.","source":"https://www.cdc.gov/diabetes/about/about-type-2-diabetes.html"},
+ {"id":"E6","subject":"Tiểu đường type 2","relation":"HAS_RISK_FACTOR","object":"Tuổi","text":"Tuổi là một trong những yếu tố liên quan đến nguy cơ tiểu đường type 2.","source":"https://www.cdc.gov/diabetes/risk-factors/"}
+]

@@ -1,6 +1,12 @@
-.vercel/
-*.tar.gz
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+artifacts/audit.jsonl
+exports/analysis-*.json
+.DS_Store
 .pytest_cache/

@@ -1,0 +1,122 @@
+{
+  "model_version": "diabetes_mlp_csv_v3",
+  "features": [
+    "gender",
+    "age",
+    "hypertension",
+    "heart_disease",
+    "smoking_history",
+    "bmi",
+    "HbA1c_level",
+    "blood_glucose_level"
+  ],
+  "target": "diabetes",
+  "architecture": [
+    15,
+    64,
+    32,
+    16,
+    1
+  ],
+  "input_dim": 15,
+  "encoded_features": [
+    "num__age",
+    "num__hypertension",
+    "num__heart_disease",
+    "num__bmi",
+    "num__HbA1c_level",
+    "num__blood_glucose_level",
+    "cat__gender_Female",
+    "cat__gender_Male",
+    "cat__gender_Other",
+    "cat__smoking_history_No Info",
+    "cat__smoking_history_current",
+    "cat__smoking_history_ever",
+    "cat__smoking_history_former",
+    "cat__smoking_history_never",
+    "cat__smoking_history_not current"
+  ],
+  "threshold": 0.5,
+  "threshold_note": "Ngưỡng phân lớp kỹ thuật, không phải ngưỡng chẩn đoán",
+  "dataset": "diabetes.csv",
+  "sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+  "seed": 42,
+  "split": {
+    "train": 67297,
+    "validation": 14417,
+    "test": 14432
+  },
+  "class_counts": {
+    "0": 87664,
+    "1": 8482
+  },
+  "best_epoch": 34,
+  "metrics": {
+    "accuracy": 0.9708980044345898,
+    "precision": 1.0,
+    "recall": 0.6700706991358995,
+    "f1": 0.8024459078080903,
+    "roc_auc": 0.9760697414849987,
+    "average_precision": 0.8795710950447256,
+    "confusion_matrix": [
+      [
+        13159,
+        0
+      ],
+      [
+        420,
+        853
+      ]
+    ]
+  },
+  "train_ranges": {
+    "age": [
+      0.08,
+      80.0
+    ],
+    "hypertension": [
+      0.0,
+      1.0
+    ],
+    "heart_disease": [
+      0.0,
+      1.0
+    ],
+    "bmi": [
+      10.01,
+      95.69
+    ],
+    "HbA1c_level": [
+      3.5,
+      9.0
+    ],
+    "blood_glucose_level": [
+      80.0,
+      300.0
+    ]
+  },
+  "preprocessing": "StandardScaler for numeric + OneHotEncoder for categorical, fit on train only; No Info is a category",
+  "calibrated": false,
+  "raw_rows": 100000,
+  "deduplicated_rows": 96146,
+  "conflicting_feature_groups": 91,
+  "split_class_counts": {
+    "train": {
+      "0": 61360,
+      "1": 5937
+    },
+    "validation": {
+      "0": 13145,
+      "1": 1272
+    },
+    "test": {
+      "0": 13159,
+      "1": 1273
+    }
+  },
+  "batch_size": 512,
+  "epochs_run": 40,
+  "sklearn_version": "1.8.0",
+  "torch_version": "2.10.0+cpu",
+  "majority_baseline_accuracy": 0.9117932372505543
+}

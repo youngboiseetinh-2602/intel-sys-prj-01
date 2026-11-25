@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+joblib==1.5.3
+torch==2.10.0+cpu
+fastapi==0.128.2
+uvicorn>=0.34,<1
+neo4j>=5,<7
+matplotlib>=3.9,<4

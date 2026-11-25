@@ -1,6 +1,6 @@
 .git
 .venv
-__pycache__
-model-package
-tests
-.openai
+**/__pycache__
+.env
+.env.*
+artifacts/audit.jsonl

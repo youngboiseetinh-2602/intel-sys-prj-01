@@ -1,0 +1,96 @@
+{
+  "request_id": "c6f0cee95c9843f39ad85ab332e96ea9",
+  "status": "partial",
+  "report": {
+    "prediction": {
+      "prediction": 0,
+      "score": 0.03650001063942909,
+      "threshold": 0.5,
+      "calibrated": false
+    },
+    "rule_results": {
+      "flags": [],
+      "review_required": false,
+      "rule_scope": "data/model quality only"
+    },
+    "knowledge_answer": "[E1] Tiền sử gia đình mắc tiểu đường là một yếu tố nguy cơ của tiểu đường type 2.\n[E6] Tuổi là một trong những yếu tố liên quan đến nguy cơ tiểu đường type 2.\n[E2] Tiền tiểu đường làm tăng nguy cơ phát triển tiểu đường type 2.",
+    "generation_mode": "template",
+    "generation_status": "not_configured",
+    "limitations": "Nguyên mẫu học tập; điểm mô hình chưa hiệu chuẩn, không phải chẩn đoán hay chỉ định điều trị.",
+    "sources": [
+      {
+        "id": "E1",
+        "subject": "Tiểu đường type 2",
+        "relation": "HAS_RISK_FACTOR",
+        "object": "Tiền sử gia đình",
+        "text": "Tiền sử gia đình mắc tiểu đường là một yếu tố nguy cơ của tiểu đường type 2.",
+        "source": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/diabetes/game-plan-preventing-type-2-diabetes/prediabetes-screening-how-why/risk-factors-diabetes",
+        "similarity": 0.4812630285909364
+      },
+      {
+        "id": "E6",
+        "subject": "Tiểu đường type 2",
+        "relation": "HAS_RISK_FACTOR",
+        "object": "Tuổi",
+        "text": "Tuổi là một trong những yếu tố liên quan đến nguy cơ tiểu đường type 2.",
+        "source": "https://www.cdc.gov/diabetes/risk-factors/",
+        "similarity": 0.3799139740368461
+      },
+      {
+        "id": "E2",
+        "subject": "Tiểu đường type 2",
+        "relation": "HAS_RISK_FACTOR",
+        "object": "Tiền tiểu đường",
+        "text": "Tiền tiểu đường làm tăng nguy cơ phát triển tiểu đường type 2.",
+        "source": "https://www.cdc.gov/diabetes/risk-factors/",
+        "similarity": 0.30209368752932414
+      }
+    ],
+    "graph": {
+      "retrieval_mode": "tfidf",
+      "graph_status": "not_configured",
+      "graph": []
+    },
+    "prediction_available": true
+  },
+  "trace": [
+    {
+      "agent": "PatientDataAgent",
+      "status": "ok",
+      "version": "v2",
+      "duration_ms": 0.01
+    },
+    {
+      "agent": "DLPredictionAgent",
+      "status": "ok",
+      "version": "diabetes_mlp_csv_v3",
+      "duration_ms": 7.26
+    },
+    {
+      "agent": "RuleBasedAgent",
+      "status": "ok",
+      "version": "v2",
+      "duration_ms": 0.01
+    },
+    {
+      "agent": "KGRAGAgent",
+      "status": "partial",
+      "version": "v2",
+      "duration_ms": 1.79
+    },
+    {
+      "agent": "ExplanationAgent",
+      "status": "partial",
+      "version": "v2",
+      "duration_ms": 0.01
+    },
+    {
+      "agent": "MonitoringAgent",
+      "status": "ok",
+      "version": "v2",
+      "duration_ms": 0.21
+    }
+  ],
+  "latency_ms": 9.43,
+  "limitations": "Nguyên mẫu học tập; điểm mô hình chưa hiệu chuẩn, không phải chẩn đoán hay chỉ định điều trị."
+}

@@ -1,0 +1,10 @@
+{
+  "gender": "Female",
+  "age": 50,
+  "hypertension": 0,
+  "heart_disease": 0,
+  "smoking_history": "never",
+  "bmi": 25.5,
+  "HbA1c_level": 5.7,
+  "blood_glucose_level": 140
+}
