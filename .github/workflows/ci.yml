@@ -17,4 +17,5 @@ jobs:
           node-version: '22'
       - run: pip install -r requirements-runtime.txt 'httpx>=0.27,<1'
       - run: node --check diabetes-ai-site/app.js
+      - run: node tools/build-vercel.mjs
       - run: python -m unittest discover -s tests -v

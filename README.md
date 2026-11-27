@@ -21,6 +21,27 @@ python -m uvicorn api:app --host 127.0.0.1 --port 8000
 
 Chạy từ thư mục gốc repo. Không cần train lại. TF-IDF hoạt động offline; Neo4j và Ollama là tùy chọn. `.env.example` chỉ minh họa biến môi trường; ứng dụng đọc biến từ tiến trình, không tự tải file `.env`.
 
+## Deploy giao diện lên Vercel
+
+Repo có `vercel.json` để xuất giao diện từ `diabetes-ai-site/` vào `dist/`, giữ đúng các URL `/static/styles.css` và `/static/app.js`. Không xuất dữ liệu huấn luyện hoặc mã Python ra website tĩnh.
+
+Trong Vercel → Project → Settings → Build and Deployment:
+
+- Root Directory: để trống (gốc repository).
+- Framework Preset: Other.
+- Build Command: `node tools/build-vercel.mjs` (đã khai báo trong `vercel.json`).
+- Output Directory: `dist` (đã khai báo trong `vercel.json`).
+
+Sau đó deploy lại commit mới nhất của nhánh `main`. Kiểm tra URL Production trong mục Domains; URL chứa `-git-main-` có thể yêu cầu đăng nhập do Deployment Protection.
+
+Cấu hình này chỉ deploy giao diện. Các chức năng `/health`, `/model-info`, `/predict`, `/analyze` và `/docs` vẫn cần backend FastAPI. Muốn chạy toàn bộ ứng dụng, deploy Docker theo hướng dẫn ở trên trên dịch vụ hỗ trợ container, rồi cấu hình proxy API từ Vercel tới backend. Chưa có URL backend trong repo nên chưa thiết lập proxy; giao diện sẽ báo backend chưa sẵn sàng khi chỉ deploy tĩnh.
+
+Kiểm tra build giao diện tại máy:
+
+```sh
+node tools/build-vercel.mjs
+```
+
 ## Kiểm tra
 
 ```sh

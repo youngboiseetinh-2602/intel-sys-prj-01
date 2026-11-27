@@ -10,3 +10,5 @@ artifacts/audit.jsonl
 exports/analysis-*.json
 .DS_Store
 .pytest_cache/
+dist/
+.vercel/
